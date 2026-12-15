@@ -1,0 +1,5 @@
+acm_certificate_arn = "arn:aws:acm:ap-south-1:123456789012:certificate/00000000-0000-0000-0000-000000000000"
+public_base_url     = "https://links.example.com"
+state_bucket_name   = "relay-tfstate-123456789012"
+lock_table_arn      = "arn:aws:dynamodb:ap-south-1:123456789012:table/relay-tflock"
+alarm_email         = ""

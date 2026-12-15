@@ -1,0 +1,8 @@
+# The shortener's ALB is the public HTTPS entrypoint. Tasks have no public IP,
+# port 8080 is only reachable from the ALB security group, and a regional WAF
+# is associated. See docs/adr/0001-private-tasks-no-nat.md.
+AWS-0053
+
+# ALB access logs only support SSE-S3. The archive bucket and the state bucket
+# use a customer managed key. See the comment on aws_s3_bucket_server_side_encryption_configuration.alb_logs.
+AWS-0132

@@ -1,0 +1,13 @@
+.git
+.github
+node_modules
+dist
+test
+docs
+terraform
+monitoring
+coverage
+*.md
+.env
+.env.*
+!.env.example

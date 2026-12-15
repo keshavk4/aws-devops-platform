@@ -1,0 +1,3 @@
+state_bucket_name = "relay-tfstate-123456789012"
+lock_table_name   = "relay-tflock"
+aws_region        = "ap-south-1"
